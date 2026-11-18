@@ -1,0 +1,20 @@
+# Sensitive keys & credentials (strictly excluded)
+makefun-keypair.json
+*.keypair.json
+*-keypair.json
+wallet*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+.env
+.env.*
+!.env.example
+
+# Local build & preview artifacts
+out/
+preview/
+*.tar.gz
+node_modules/
+__pycache__/
